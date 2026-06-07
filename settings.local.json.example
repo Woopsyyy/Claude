@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(update-alternatives --list java)",
+      "Read(//usr/lib/jvm/**)",
+      "Bash(/usr/lib/jvm/java-25-openjdk-amd64/bin/java *)",
+      "Bash(sudo update-alternatives --set java /usr/lib/jvm/java-25-openjdk-amd64/bin/java)",
+      "Bash(sudo update-alternatives --set javac /usr/lib/jvm/java-25-openjdk-amd64/bin/javac)",
+      "Bash(cat)",
+      "Bash(bash -lc 'java -version 2>&1; echo \"JAVA_HOME=$JAVA_HOME\"')"
+    ]
+  }
+}

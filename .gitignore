@@ -1,0 +1,36 @@
+# Credentials & Secrets (CRITICAL)
+.credentials.json
+mcp-needs-auth-cache.json
+
+# Local Configuration
+settings.local.json
+
+# Session History & Caches
+history.jsonl
+sessions/
+session-env/
+cache/
+telemetry/
+downloads/
+backups/
+file-history/
+paste-cache/
+shell-snapshots/
+tasks/
+plans/
+worktrees/
+projects/
+
+# Plugins dynamic directories
+plugins/cache/
+plugins/marketplaces/
+plugins/plugin-catalog-cache.json
+plugins/data/
+
+# Updates and cleanups
+.last-cleanup
+.last-update-result.json
+
+# OS Specific
+.DS_Store
+Thumbs.db
